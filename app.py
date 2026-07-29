@@ -1,15 +1,3 @@
-# pip install streamlit
-
-# import joblib
-
-# model = joblib.load("LR_housing.pkl")
-# scaler = joblib.load("scaler.pkl")
-# columns = joblib.load("columns (1).pkl")
-
-# print("Loaded successfully")
-
-
-
 import streamlit as st
 import pandas as pd
 import joblib
